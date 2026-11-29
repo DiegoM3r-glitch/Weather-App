@@ -31,7 +31,6 @@ document.getElementById("weatherForm").addEventListener("submit", function(e) {
 			document.getElementById("condition").textContent =
         data.weather[0].description;
 		
-			//IMAGE CODE GOES HERE
 			const weatherCondition = data.weather[0].main;
 			const weatherImage = document.querySelector("#today img");
 
@@ -57,7 +56,6 @@ document.getElementById("weatherForm").addEventListener("submit", function(e) {
 				console.log("Error:", error);
 			});
 		
-
 		fetch(forecastURL)
     .then(response => response.json())
     .then(data => {
