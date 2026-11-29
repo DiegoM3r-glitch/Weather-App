@@ -1,0 +1,44 @@
+﻿body{
+	background-color: lightblue;
+}
+
+button {
+	background-color:#008000;
+}
+
+#today {
+	max-width: 180px;
+	padding: 8px;
+	margin: 20px auto;
+}
+
+#today img {
+    max-width: 300px;
+	width: 90%;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto;
+}
+
+#today h2 {
+    font-size: clamp(20px, 3vw, 28px);
+}
+
+#today span {
+    font-size: clamp(14px, 2vw, 18px);
+}
+
+#map {
+    height: 400px;
+    width: 90%;
+    margin: 20px auto;
+    border: 2px solid black;
+}
+
+.world-map {
+    width: 90%;
+    max-width: 1000px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
