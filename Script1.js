@@ -1,7 +1,14 @@
 // JavaScript source code
 
-document.getElementById("weatherForm").addEventListener("submit", function(e) {
+document.getElementById("weatherForm").addEventListener("reset",function() {
+		 
+	document.getElementById("successMessage").style.display = "none";
+	
+});
+	document.getElementById("weatherForm").addEventListener("submit", function(e) {
 		e.preventDefault();
+		
+		document.getElementById("successMessage").style.display = "none";
 		
 		const locationInput = document.getElementById("lday");
 		const location = locationInput.value;
@@ -19,6 +26,9 @@ document.getElementById("weatherForm").addEventListener("submit", function(e) {
 		
 
 		if (data.cod === 200) {
+			
+				document.getElementById("successMessage").style.display = "block";
+			
 			const celsius = data.main.temp;
 			const fahrenheit = (celsius * 9/5) + 32;
 
@@ -56,6 +66,7 @@ document.getElementById("weatherForm").addEventListener("submit", function(e) {
 				console.log("Error:", error);
 			});
 		
+
 		fetch(forecastURL)
     .then(response => response.json())
     .then(data => {
@@ -71,4 +82,3 @@ document.getElementById("weatherForm").addEventListener("submit", function(e) {
 		
     });
 });
-
