@@ -1,9 +1,9 @@
 ﻿body{
-	background-color: lightblue;
+	background-color: #5DADE2;
 }
 
 button {
-	background-color:#008000;
+	background-color:#008A00;
 }
 
 #today {
@@ -30,4 +30,15 @@ button {
     height: auto;
     display: block;
     margin: 20px auto;
+}
+
+#successMessage {
+	display: none;
+	color: black;
+	background-color: green;
+	border: 2px solid gray;
+	padding: 15px;
+	text-align: center;
+	border-radius: 8px;
+	font-weight: bold;
 }
