@@ -8,10 +8,14 @@
 	<title>Weather Web Page</title>
 </head>
 <body>
-    <h1>Weather Web Page</h1>
-	
-	<hr style="background-color:#183153;" size="60px">
+<header style= "background-color: #183153; top: 0; z-index: 1000;">
+
 		<fieldset>
+			<h1 style="text-align:center; padding: 20px" >Weather Web Page</h1>
+		</fieldset>
+	
+</header>
+		<fieldset class="location-section">
 
 		<form id="weatherForm">
 		
@@ -25,52 +29,43 @@
 					Please scroll down to check the weather for today.</p>
 		</form>
 		
-		</fieldset>
 	<br>
 	<br>
 	
 		<img src="IMG/world-map-labels.png" alt="World map with example cities" class="world-map">
 		
+		</fieldset>
 	<br>
+	<div class="weather-table-section">
+		<table border="1" width="100%" color="#183153">
 		
-	<fieldset id="today">
-		
-		<h2>Today</h2> 
-	
-	<br>
-	<br>
-		
-		<img src="" alt="">
-		
-	</fieldset>
-	
-	<hr style="background-color:#183153;" size="60px">
-	
-	<fieldset>
-
-		<h1> Information </h1>
-		
-	<br>
-	
-		<h2> Temperature: <span id="temperature">--</span> </h2>
-		
-	<br>
-		
-		<h2> Weather condition: <span id="condition">--</span> </h2>
-		
-	<br>
-	
-		<h2> Chance of rain: <span id="rain">--%</span> </h2>
-	
-	<br>
-	
-		<h2> Humidity: <span id="humidity">--%</span> </h2>
+			<tr>
+				<th colspan="1"> <h1> Information </h1> </th>
+				<th colspan="2"> <h1> Today </h1> </th>
+			</tr>
 			
-	</fieldset>
+			<tr>
+				<td > <h2> Temperature: <span id="temperature">--</span> </h2> </td>
+					<!--Image part is for allowing Script1.js to select which image to choose.-->
+				<td rowspan="4" id="today"> <img src="" alt=""> </td>
+			</tr>
+	
+			<tr>
+				<td > <h2> Weather condition: <span id="condition">--</span> </h2> </td>
+			</tr>
 			
-		<hr style="background-color:#183153;" size="60px">
+			<tr>
+				<td > <h2> Chance of rain: <span id="rain">--%</span> </h2> </td>
+			</tr>
+			
+			<tr>
+				<td ><h2>  Humidity: <span id="humidity">--%</span> </h2> </td>
+			</tr>
+			
+		</table>
+	</div>
 		
-	<fieldset>
+	<fieldset class="location-section">
 		
 		<h2>Other Weather Website</h2>
 		
@@ -94,14 +89,23 @@
 <br>
 
 	</fieldset>
-			
-		<hr style="background-color:#183153;" size="60px">
 		
-		<footer>
-				<aside>
-					<p style="text-align: right;">© 2026 Mi Página Personal</p>
+		<footer style="background-color: #183153; padding: 15px 0;">
+				<aside style="padding-right: 10px; text-align: right;">
+					<p style="text-align: right; color: #FFFFFF;">© 2026-2026 My personal Website</p>
 					
-					<p style="text-align: right;">Created by DiegoM3r-glitch </p>
+					<p style="text-align: right; color: #FFFFFF;">Created by Diego Mercado </p>
+					
+					<p style="text-align: right; color: #FFFFFF;">Assisted to finding information from ChatGPT </p>
+					
+					<p style="text-align: right; color: #FFFFFF;">OpenWeatherMap </p>
+					
+					<p style="text-align: right; color: #FFFFFF;">For a university project </p>
+					
+					<p style="text-align: right; color: #FFFFFF;">Weather data provided by</p>
+						<a href="https://home.openweathermap.org/" target="_blank" class="weather-credit" style="display: inline-block;">
+								<!--openweather found a free img-->
+							<img src="IMG/openweather.png" alt="OpenWeather logo" width="90px" height="auto"></a>
 				</aside>
 		</footer>
 	
