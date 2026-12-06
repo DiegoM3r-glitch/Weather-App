@@ -1,11 +1,20 @@
-﻿body{
+﻿/* General page formatting */
+* {
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+}
+
+body{
 	background-color: #5DADE2;
 }
+
 
 button {
 	background-color:#008A00;
 }
 
+/* Weather information image container */
 #today {
 	max-width: 180px;
 	padding: 8px;
@@ -30,6 +39,7 @@ button {
     height: auto;
     display: block;
     margin: 20px auto;
+	border-radius: 25px;
 }
 
 #successMessage {
@@ -41,4 +51,47 @@ button {
 	text-align: center;
 	border-radius: 8px;
 	font-weight: bold;
+}
+
+/*Location search section layout and border. */
+.location-section {
+	border: 3px solid #183153;
+	border-radius: 15px;
+	padding: 10px;
+	width: 95%;
+	max-width: 1200px;
+	Margin: 20px auto;
+}
+
+.weather-table-section {
+	border: 3px solid #183153;
+	border-radius: 15px;
+	padding: 0px;
+	width: 95%;
+	max-width: 1200px;
+	Margin: 20px auto;
+	overflow: hidden;
+}
+
+table {
+	width:100%;
+	border-collapse: collapse;
+	border-spacing: 100%;
+	border: 3px solid #183153;
+}
+
+th,td {
+	border: 2px solid #183153;
+	padding: 10px;
+}
+
+.weather-credit {
+	display: block;
+	text-align: right;
+}
+
+.weather-credit img {
+	display: block;
+	border-radius: 15px;
+	margin-left: auto;
 }
