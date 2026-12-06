@@ -13,6 +13,7 @@ document.getElementById("weatherForm").addEventListener("reset",function() {
 		const locationInput = document.getElementById("lday");
 		const location = locationInput.value;
 
+						// Valid API key is requied.
 		const apiKey = "9c5ddfa967b2ca2065563b7442e3c455";
 
 		const apiURL = `https://api.openweathermap.org/data/2.5/weather?q=${location}&appid=${apiKey}&units=metric`;
@@ -25,6 +26,7 @@ document.getElementById("weatherForm").addEventListener("reset",function() {
 		console.log(data);
 		
 
+			// Information
 		if (data.cod === 200) {
 			
 				document.getElementById("successMessage").style.display = "block";
@@ -41,6 +43,7 @@ document.getElementById("weatherForm").addEventListener("reset",function() {
 			document.getElementById("condition").textContent =
         data.weather[0].description;
 		
+			// Today weather
 			const weatherCondition = data.weather[0].main;
 			const weatherImage = document.querySelector("#today img");
 
@@ -72,6 +75,7 @@ document.getElementById("weatherForm").addEventListener("reset",function() {
     .then(data => {
         console.log(data);
 
+		// Chance of rain
         const rainChance = data.list[0].pop * 100;
 
         document.getElementById("rain").textContent =
@@ -82,3 +86,5 @@ document.getElementById("weatherForm").addEventListener("reset",function() {
 		
     });
 });
+
+
